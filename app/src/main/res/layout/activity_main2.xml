@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity2">
+
+    <Button
+        android:id="@+id/hesapla"
+        android:layout_width="132dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="38dp"
+        android:layout_marginBottom="86dp"
+        android:text="Button"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="@+id/bmi"
+        app:layout_constraintTop_toBottomOf="@+id/bmi" />
+
+    <EditText
+        android:id="@+id/glukoz"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginBottom="38dp"
+        android:ems="10"
+        android:hint="Glukoz Değeri Kaç?"
+        android:inputType="text"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toTopOf="@+id/bmi"
+        app:layout_constraintEnd_toEndOf="@+id/bmi"
+        app:layout_constraintStart_toStartOf="@+id/yas"
+        app:layout_constraintTop_toBottomOf="@+id/yas" />
+
+    <EditText
+        android:id="@+id/yas"
+        android:layout_width="222dp"
+        android:layout_height="0dp"
+        android:layout_marginBottom="51dp"
+        android:ems="10"
+        android:hint="Kac Yasinizdasiniz?"
+        android:inputType="text"
+        app:layout_constraintBottom_toTopOf="@+id/glukoz"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textView" />
+
+    <EditText
+        android:id="@+id/bmi"
+        android:layout_width="227dp"
+        android:layout_height="0dp"
+        android:layout_marginBottom="58dp"
+        android:ems="10"
+        android:hint="BMI Değeri Kaç?"
+        android:inputType="text"
+        app:layout_constraintBottom_toTopOf="@+id/hesapla"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/glukoz" />
+
+    <TextView
+        android:id="@+id/karsilama"
+        android:layout_width="460dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="1dp"
+        android:layout_marginTop="4dp"
+        android:layout_marginBottom="74dp"
+        android:textSize="24sp"
+        app:layout_constraintBottom_toTopOf="@+id/textView"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="256dp"
+        android:layout_height="0dp"
+        android:layout_marginBottom="68dp"
+        android:text="Değerleri Giriniz"
+        android:textSize="34sp"
+        app:layout_constraintBottom_toTopOf="@+id/yas"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/karsilama" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
